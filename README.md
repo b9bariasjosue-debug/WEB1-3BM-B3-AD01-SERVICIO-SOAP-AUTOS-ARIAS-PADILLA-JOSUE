@@ -1,4 +1,3 @@
-[Readme.txt](https://github.com/user-attachments/files/31626078/Readme.txt)
 # Tecnologías utilizadas
 
 - C#
@@ -50,9 +49,12 @@ SQL/AutosSOAPDB.sql
 
 appsettings.json // AutosSOAPDB
 
-3. Abrir el proyecto en Visual studio
+### 3. Abrir el proyecto en Visual Studio
 
-AutosSOAP.sln
+Abrir el archivo:
+
+```text
+AutosSOAP.csproj
 
 4. Ejecutar el proyecto de visual studio
 
