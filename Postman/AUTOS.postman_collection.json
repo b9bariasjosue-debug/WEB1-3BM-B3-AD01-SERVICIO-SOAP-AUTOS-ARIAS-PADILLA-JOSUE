@@ -1,0 +1,364 @@
+{
+  "info": {
+    "_postman_id": "8b1d9003-5833-4565-8fea-460b5c3a2002",
+    "name": "AUTOS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47600218",
+    "_collection_link": "https://go.postman.co/collection/47600218-8b1d9003-5833-4565-8fea-460b5c3a2002?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Obtenercategoria",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/ObtenerCategorias",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:ObtenerCategorias/>\r\n    </soap:Body>\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ObtenerVehiculos",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/ObtenerVehiculos",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:ObtenerVehiculos/>\r\n    </soap:Body>\r\n\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ObtenerVehiculo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/ObtenerVehiculo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:ObtenerVehiculo>\r\n            <tem:id>6</tem:id>\r\n        </tem:ObtenerVehiculo>\r\n    </soap:Body>\r\n\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Agregar",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/AgregarVehiculo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\"\r\n    xmlns:aut=\"http://schemas.datacontract.org/2004/07/AutosSOAP.Models\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:AgregarVehiculo>\r\n            <tem:vehiculo>\r\n                <aut:Anio>2025</aut:Anio>\r\n                <aut:Estado>true</aut:Estado>\r\n                <aut:IdCategoria>1</aut:IdCategoria>\r\n                <aut:Marca>Josue</aut:Marca>\r\n                <aut:Modelo>Elantra</aut:Modelo>\r\n                <aut:Placa>ABC-9999</aut:Placa>\r\n                <aut:Precio>26000.00</aut:Precio>\r\n            </tem:vehiculo>\r\n        </tem:AgregarVehiculo>\r\n    </soap:Body>\r\n\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/ActualizarVehiculo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\"\r\n    xmlns:aut=\"http://schemas.datacontract.org/2004/07/AutosSOAP.Models\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:ActualizarVehiculo>\r\n            <tem:vehiculo>\r\n                <aut:IdVehiculo>6</aut:IdVehiculo>\r\n                <aut:Placa>ABC-1234</aut:Placa>\r\n                <aut:Marca>Josue</aut:Marca>\r\n                <aut:Modelo>Elantra</aut:Modelo>\r\n                <aut:Anio>2026</aut:Anio>\r\n                <aut:Precio>31000.00</aut:Precio>\r\n                <aut:Estado>true</aut:Estado>\r\n                <aut:IdCategoria>2</aut:IdCategoria>\r\n            </tem:vehiculo>\r\n        </tem:ActualizarVehiculo>\r\n    </soap:Body>\r\n\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/EliminarVehiculo",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:EliminarVehiculo>\r\n            <tem:id>6</tem:id>\r\n        </tem:EliminarVehiculo>\r\n    </soap:Body>\r\n\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ],
+          "query": [
+            {
+              "key": "",
+              "value": "",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "",
+              "value": "",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ObtenerVehiculosPorMarca",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/ObtenerVehiculosPorMarca",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:ObtenerVehiculosPorMarca>\r\n            <tem:marca>Hyundai</tem:marca>\r\n        </tem:ObtenerVehiculosPorMarca>\r\n    </soap:Body>\r\n\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "VehiculosPorCategoria",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/xml; charset=utf-8",
+            "type": "text"
+          },
+          {
+            "key": "SOAPAction",
+            "value": "http://tempuri.org/IAutoService/ObtenerVehiculosPorCategoria",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\r\n<soap:Envelope\r\n    xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"\r\n    xmlns:tem=\"http://tempuri.org/\">\r\n\r\n    <soap:Header/>\r\n\r\n    <soap:Body>\r\n        <tem:ObtenerVehiculosPorCategoria>\r\n            <tem:idCategoria>1</tem:idCategoria>\r\n        </tem:ObtenerVehiculosPorCategoria>\r\n    </soap:Body>\r\n\r\n</soap:Envelope>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5254/AutoService.svc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5254",
+          "path": [
+            "AutoService.svc"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}
